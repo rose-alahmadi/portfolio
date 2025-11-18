@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Rose Alahmadi - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <h1>Rose Alahmadi</h1>
+        <nav>
+          <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <!-- No profile picture as requested -->
+        <p>
+          I am a junior Electrical and Computer Engineering student at Effat University
+          with a strong passion for building systems that blend hardware and software.
+          I enjoy creating hands-on projects using microcontrollers such as Arduinos and
+          Raspberry Pis, and I’m especially interested in how electronics, programming,
+          and real-world problem-solving come together.
+        </p>
+        <p>
+          My work often focuses on embedded systems, sensors, and radars, and I love the
+          process of designing something physical, then bringing it to life through code.
+          I’m also curious about game development and hope to explore it further in the
+          future. I’m driven by creativity, experimentation, and the excitement of turning
+          ideas into functional projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="portfolio-grid">
+
+          <!-- PROJECT 1 -->
+          <div class="portfolio-item">
+            <h3>Ultrasonic Radar System (Arduino-Based)</h3>
+            <p>
+              A radar-style scanning system that uses an ultrasonic sensor mounted on a servo motor
+              to detect objects and visualize their distance and angle. The system mimics real radar
+              behavior by sweeping across a defined range and sending the data to a display.
+            </p>
+            <p><strong>Tech Stack:</strong> Arduino Uno, HC-SR04 Ultrasonic Sensor, SG90 Servo Motor, C/C++, Serial Monitor</p>
+            <p><strong>Challenges Faced:</strong> Calibrating the ultrasonic sensor for accurate readings, synchronizing the servo
+              movement with measurements, and handling noisy or unstable data at certain angles.</p>
+            <p><strong>What I Learned:</strong> How to interface multiple components using Arduino, basics of signal noise and smoothing
+              techniques, and how radar-style systems work conceptually with real-time visualization.</p>
+          </div>
+
+          <!-- PROJECT 2 -->
+          <div class="portfolio-item">
+            <h3>Raspberry Pi Pico Thermometer &amp; Clock</h3>
+            <p>
+              A compact embedded system that displays current temperature readings along with a real-time
+              digital clock. The Raspberry Pi Pico reads continuous sensor data while maintaining time using
+              an integrated or external RTC.
+            </p>
+            <p><strong>Tech Stack:</strong> Raspberry Pi Pico, MicroPython, Temperature Sensor, RTC Module, OLED/LCD Display</p>
+            <p><strong>Challenges Faced:</strong> Integrating live sensor data with real-time clock updates without delays, dealing
+              with MicroPython library limitations, and ensuring stable temperature readings.</p>
+            <p><strong>What I Learned:</strong> How to program the Raspberry Pi Pico using MicroPython, work with real-time data and
+              manage multiple tasks, and better understand embedded timing and sensor communication.</p>
+          </div>
+
+          <!-- PROJECT 3 -->
+          <div class="portfolio-item">
+            <h3>Intelligent Obstacle-Avoiding Robot (Arduino)</h3>
+            <p>
+              An autonomous robot capable of detecting obstacles and adjusting its path in real time.
+              The robot uses ultrasonic sensors and motor control logic to decide when to turn, stop, or reroute.
+            </p>
+            <p><strong>Tech Stack:</strong> Arduino Uno, Ultrasonic Sensors, Motor Driver (L298N), DC Motors, C/C++</p>
+            <p><strong>Challenges Faced:</strong> Designing a reliable decision-making algorithm, managing inconsistent sensor readings
+              while the robot is moving, and controlling motors smoothly to avoid jerky movement.</p>
+            <p><strong>What I Learned:</strong> How to combine hardware and software to create autonomous behavior, basics of robotics
+              decision-making and control systems, and how to tune motors and timing for smooth navigation.</p>
+          </div>
+
+          <!-- PROJECT 4 -->
+          <div class="portfolio-item">
+            <h3>Smart Car Parking System (Arduino)</h3>
+            <p>
+              A system that detects available parking spaces using ultrasonic sensors and displays the
+              status using indicators. Designed to automate monitoring of parking slots in a simple,
+              scalable way.
+            </p>
+            <p><strong>Tech Stack:</strong> Arduino Uno, Ultrasonic Sensors, LEDs / LCD Display, C/C++</p>
+            <p><strong>Challenges Faced:</strong> Distinguishing between small movements and actual car presence, managing multiple
+              sensors without interference, and designing simple yet scalable logic for several parking slots.</p>
+            <p><strong>What I Learned:</strong> How to use multiple sensors efficiently in one Arduino project, how parking automation
+              concepts work, and how to write clean, readable embedded code for real-time applications.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="container">
+        <h2>Contact &amp; Links</h2>
+        <p>You can reach me or view more of my work here:</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> <a href="mailto:rose.alahmadi123@gmail.com">rose.alahmadi123@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/rose-alahmadi" target="_blank">github.com/rose-alahmadi</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rose-alahmadi-a731a921b" target="_blank">linkedin.com/in/rose-alahmadi-a731a921b</a></li>
+        </ul>
+      </div>
+    </section>
+  </body>
+</html>
